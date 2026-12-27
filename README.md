@@ -53,7 +53,7 @@ My current focus is on **programming fundamentals, problem solving, and web deve
 ## 📊 GitHub Activity & Progress
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ihasan2008&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ihasan2008&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub statistics" />
   <img src="https://streak-stats.demolab.com?user=ihasan2008&hide_border=true&theme=transparent" height="165" alt="GitHub contribution streak" />
 </p>
 
